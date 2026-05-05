@@ -1,0 +1,214 @@
+
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: Arial, sans-serif; background: #fff; color: #111; }
+
+  nav { text-align: center; padding: 1.4rem 2rem 1rem; border-bottom: 1px solid #eee; }
+  .logo { font-size: 22px; font-weight: 700; color: #111; }
+  .logo span { color: #00b4d8; }
+
+  .hero { text-align: center; padding: 2.5rem 1.5rem 2rem; max-width: 600px; margin: 0 auto; }
+  .hero-badge { font-size: 14px; color: #555; margin-bottom: 1rem; }
+  .hero h1 { font-size: clamp(2rem, 8vw, 3rem); font-weight: 900; line-height: 1.05; text-transform: uppercase; letter-spacing: -1px; margin-bottom: 0.2rem; color: #111; }
+  .hero h1 .cyan { color: #00b4d8; font-style: italic; display: block; }
+  .hero p { font-size: 15px; color: #444; line-height: 1.6; margin: 1rem auto 1.6rem; max-width: 480px; }
+  .hero p strong { color: #111; }
+
+  .pill-stack { display: flex; flex-direction: column; gap: 10px; max-width: 320px; margin: 0 auto 2rem; }
+  .pill-btn,
+  .pill-btn:hover,
+  .pill-btn:focus,
+  .pill-btn:active {
+    background: #1a1a2e !important;
+    color: #fff !important;
+    border: none !important;
+    border-radius: 6px;
+    padding: 13px 20px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: default;
+    text-align: center;
+    outline: none;
+    display: block;
+  }
+
+  .carousel-section { border-top: 1px solid #eee; border-bottom: 1px solid #eee; padding: 1.4rem 0; overflow: hidden; }
+  .carousel-track { display: flex; align-items: center; gap: 3rem; animation: scroll 18s linear infinite; width: max-content; pointer-events: none; }
+  .carousel-logo { height: 44px; width: auto; object-fit: contain; opacity: 0.85; flex-shrink: 0; }
+  @keyframes scroll { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+
+  /* FAQ */
+  .faq-section { max-width: 700px; margin: 0 auto; padding: 4rem 2rem 2rem; }
+  .faq-title {
+    text-align: center;
+    font-size: clamp(1.2rem, 4vw, 1.6rem);
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 2.5rem;
+    color: #0f1f3d;
+  }
+  .faq-item { border-bottom: 1px solid #dde3ea; }
+  .faq-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.3rem 0;
+    cursor: pointer;
+    user-select: none;
+    gap: 16px;
+  }
+  .faq-row:hover { background: transparent; }
+  .faq-question {
+    font-size: 16px;
+    font-weight: 700;
+    color: #0f1f3d;
+    line-height: 1.3;
+  }
+  .faq-icon {
+    font-size: 22px;
+    color: #00b4d8;
+    font-weight: 300;
+    flex-shrink: 0;
+    line-height: 1;
+    transition: transform 0.2s;
+    width: 24px;
+    text-align: center;
+  }
+  .faq-icon.open { transform: rotate(45deg); }
+  .faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s ease, padding 0.35s;
+    padding: 0;
+  }
+  .faq-answer.open {
+    max-height: 300px;
+    padding-bottom: 1.2rem;
+  }
+  .faq-answer-inner {
+    background: #f0f6fa;
+    border-radius: 8px;
+    padding: 1rem 1.2rem;
+    font-size: 15px;
+    color: #333;
+    line-height: 1.7;
+  }
+
+  .contact-section { max-width: 600px; margin: 0 auto; padding: 2.5rem 1.5rem 1rem; }
+  .contact-section h2 { font-size: clamp(1.8rem, 6vw, 2.4rem); color: #00b4d8; font-weight: 700; text-align: center; margin-bottom: 1.2rem; }
+  .contact-desc { font-size: 14px; color: #555; margin-bottom: 1.5rem; }
+  .contact-desc strong { color: #111; display: block; font-size: 15px; margin-bottom: 4px; }
+  .services-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 24px; margin-bottom: 2rem; }
+  .svc { font-size: 14px; color: #333; display: flex; align-items: center; gap: 8px; }
+  .svc::before { content: '←'; color: #00b4d8; font-size: 16px; flex-shrink: 0; }
+  .calendly-wrapper { border: 1px solid #ddd; border-radius: 12px; overflow: hidden; margin-top: 1rem; }
+  footer { text-align: center; padding: 1.5rem; border-top: 1px solid #eee; font-size: 12px; color: #aaa; margin-top: 2rem; }
+</style>
+
+<nav>
+  <div class="logo">GrowthBase <span>AI</span></div>
+</nav>
+
+<div class="hero">
+  <div class="hero-badge">Done-For-You Lead Generation</div>
+  <h1>WE FILL YOUR PIPELINE.<span class="cyan">YOU CLOSE THE DEALS.</span></h1>
+  <p>Paid ads that attract <strong>high-ticket clients.</strong> AI that books them into your calendar. You just <strong>show up and sell.</strong></p>
+  <div class="pill-stack">
+    <div class="pill-btn">🚀 Grow Your Business</div>
+    <div class="pill-btn">🔥 100% Done-For-You</div>
+    <div class="pill-btn">✅ No Tire-Kicker Leads</div>
+  </div>
+</div>
+
+<div class="carousel-section">
+  <div class="carousel-track">
+    <img class="carousel-logo" src="/mnt/user-data/uploads/1.png" alt="GigHQ">
+    <img class="carousel-logo" src="/mnt/user-data/uploads/2.png" alt="TenGap">
+    <img class="carousel-logo" src="/mnt/user-data/uploads/3.png" alt="Paradigm">
+    <img class="carousel-logo" src="/mnt/user-data/uploads/4.png" alt="Break The Limits">
+    <img class="carousel-logo" src="/mnt/user-data/uploads/5.png" alt="Talentless">
+    <img class="carousel-logo" src="/mnt/user-data/uploads/6.png" alt="Relevize">
+    <img class="carousel-logo" src="/mnt/user-data/uploads/1.png" alt="GigHQ">
+    <img class="carousel-logo" src="/mnt/user-data/uploads/2.png" alt="TenGap">
+    <img class="carousel-logo" src="/mnt/user-data/uploads/3.png" alt="Paradigm">
+    <img class="carousel-logo" src="/mnt/user-data/uploads/4.png" alt="Break The Limits">
+    <img class="carousel-logo" src="/mnt/user-data/uploads/5.png" alt="Talentless">
+    <img class="carousel-logo" src="/mnt/user-data/uploads/6.png" alt="Relevize">
+  </div>
+</div>
+
+<div class="faq-section">
+  <div class="faq-title">Frequently Asked Questions</div>
+
+  <div class="faq-item">
+    <div class="faq-row" onclick="toggleFaq(this)">
+      <span class="faq-question">How quickly will I see results?</span>
+      <span class="faq-icon">+</span>
+    </div>
+    <div class="faq-answer">
+      <div class="faq-answer-inner">Most clients see their first booked calls within 48 to 72 hours of launching. Full momentum builds over the first 2 to 3 weeks as we dial in the targeting.</div>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-row" onclick="toggleFaq(this)">
+      <span class="faq-question">Do I need to know anything about ads or AI?</span>
+      <span class="faq-icon">+</span>
+    </div>
+    <div class="faq-answer">
+      <div class="faq-answer-inner">Not at all. We handle everything including ad creative, targeting, and the AI caller setup. You just show up to the calls we book for you.</div>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-row" onclick="toggleFaq(this)">
+      <span class="faq-question">What makes you different from other agencies?</span>
+      <span class="faq-icon">+</span>
+    </div>
+    <div class="faq-answer">
+      <div class="faq-answer-inner">Most agencies just run ads and hand you a list of leads. We take it a step further. Our AI caller follows up with every lead instantly, qualifies them, and books them straight into your calendar. You are not getting leads, you are getting booked appointments.</div>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-row" onclick="toggleFaq(this)">
+      <span class="faq-question">How much does it cost?</span>
+      <span class="faq-icon">+</span>
+    </div>
+    <div class="faq-answer">
+      <div class="faq-answer-inner">Our service starts at $5,000 per month with ad spend separate. Every business is different so we recommend booking a call so we can walk you through exactly what makes sense for your situation.</div>
+    </div>
+  </div>
+</div>
+
+<div class="contact-section">
+  <h2>Lets Get In Touch</h2>
+  <div class="contact-desc">
+    <strong>Not sure where to start?</strong>
+    We'll analyze your current client acquisition, ideal customer, and offer to build a done-for-you growth system that fills your calendar with ready-to-buy clients.
+  </div>
+  <div class="services-grid">
+    <div class="svc">Done-For-You Ad Campaigns</div>
+    <div class="svc">AI Caller That Books Meetings 24/7</div>
+    <div class="svc">Weekly Performance Reporting</div>
+    <div class="svc">Qualified High-Ticket Leads Only</div>
+  </div>
+  <div class="calendly-wrapper">
+    <div class="calendly-inline-widget" data-url="https://calendly.com/salvador-growth-automation/new-meeting?hide_event_type_details=1&hide_gdpr_banner=1" style="min-width:320px;height:700px;"></div>
+    <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
+  </div>
+</div>
+
+<footer>© 2025. All rights reserved.</footer>
+
+<script>
+function toggleFaq(row) {
+  const answer = row.nextElementSibling;
+  const icon = row.querySelector('.faq-icon');
+  const isOpen = answer.classList.contains('open');
+  document.querySelectorAll('.faq-answer').forEach(a => a.classList.remove('open'));
+  document.querySelectorAll('.faq-icon').forEach(i => i.classList.remove('open'));
+  if (!isOpen) { answer.classList.add('open'); icon.classList.add('open'); }
+}
+</script>
